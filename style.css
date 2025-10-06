@@ -1,0 +1,267 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    font-family: 'roboto', sans-serif;
+    background-color: #286399b6
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: rgb(16, 3, 27);
+    color: rgb(7, 41, 95);
+    position: fixed;
+    top: 0%;
+    width: 100%;
+}
+ul{
+    display: flex;
+}
+ul li {
+    list-style: none;
+
+}
+ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    margin-inline: 20px;
+    color: rgb(232, 238, 240); 
+}
+ul li a:hover {
+    color: rgb(9, 10, 11);
+    border-bottom: 2px solid rgb(4, 3, 3);
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+    color: rgb(231, 226, 226);
+}
+.main {
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  background-color: #089fa2;
+  height: 640px;
+  padding: 20px;
+  color: rgba(245, 236, 236, 0.932);
+;
+}
+
+.mainText h1 {
+  font-size: 10px;
+  margin-top: 10px;
+  margin-inline: 20px;
+}
+
+.mainText h3 {
+  font-size: 24px;
+  margin-top: 10px;
+  padding: 10px ;
+}
+
+.mainText button {
+  height: 100px;
+  width: 160px;
+  border:  solid rgb(18, 18, 32);
+  background-color: rgb(12, 8, 10);
+  color: white;
+  font-size: 18px;
+  margin-top: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.mainText button:hover {
+  background-color: rgb(18, 4, 2);
+  border: 2px solid rgb(17, 95, 174);
+  color: rgb(255, 255, 255);
+}
+
+#teams {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+
+.team {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.card {
+  width: 300px;
+  height: auto;
+  background-color: rgb(85, 130, 167);
+  
+  color: #fff;
+
+  text-align: center;
+  box-shadow: px rgba(111, 11, 11, 0.1);
+  transition: transform 0.3s ease;
+}
+
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+.card img {
+  width: 100%;
+  height: 300px;
+
+ 
+}
+
+
+
+
+
+.card p {
+  margin-top: 5px;
+  color: #261e20;
+}
+
+
+.head{
+    text-align: center;
+    padding: 80px;
+}  
+.speciality{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+} 
+.speciality .spcard{
+    width: 300px;
+    height: 400px;
+    background-color: rgb(163, 180, 229);
+    color: rgb(1, 2, 2);
+    border-radius: 5px;
+    margin-inline: 20px;
+    text-align: center;
+}
+.spcard img{
+    width: 250px;
+    height: 150px;
+   
+}
+.spcard p{
+    margin-top: 10px;
+   
+}
+.reviews {
+  width: 700px;
+  height: auto;
+  position:relative;
+  margin: auto;
+  overflow: hidden;
+box-sizing: border-box;
+  padding: 10px;
+}
+
+
+.patientReview {
+  display: flex;
+ 
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  position: absolute; 
+  left: 0;
+  top: 0;
+  transition: transform 0.5s ease-in-out;
+}
+
+
+
+.patientReview img {
+position: relative;
+  width: 300px;
+  margin-inline: 18px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#contact {
+  background-color: #f3f3f3;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+#contact .head h1 {
+  font-size: 32px;
+  color: #026d92;
+  margin-bottom: 20px;
+}
+
+.contact h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.contact input {
+  width: 300px;
+  padding: 10px;
+  margin: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#connectbtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #026d92;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s;
+}
+
+#connectbtn:hover {
+  background-color: #014e6e;
+}
+
+
+.footer {
+  background-color: #05030d;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.footer .text {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.footer h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #fff;
+  padding-bottom: 5px;
+}
+
+.footer p {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #f0f0f0;
+}
